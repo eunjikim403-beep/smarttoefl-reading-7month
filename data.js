@@ -191,8 +191,12 @@ window.READING_DATA = {
             },
             {
               "number": 5,
-              "stem": "In paragraph, why does the author provide the information that the number of signs in use had dropped from 2000 to 600 by 2300 B.C.E?",
+              "stem": "In paragraph, why does the author provide the information that the number of signs in use had dropped from 2000 to 600 by 2300",
               "choices": [
+                {
+                  "label": "B",
+                  "text": "C.E?"
+                },
                 {
                   "label": "A",
                   "text": "To argue that the development of writing involved periods of growth followed by periods of decline"
@@ -4006,11 +4010,19 @@ window.READING_DATA = {
               "choices": [
                 {
                   "label": "A",
-                  "text": "9 a.m. only"
+                  "text": "9"
+                },
+                {
+                  "label": "A",
+                  "text": "m. only"
                 },
                 {
                   "label": "B",
-                  "text": "11 a.m. and 3 p.m."
+                  "text": "11"
+                },
+                {
+                  "label": "A",
+                  "text": "m. and 3 p.m."
                 },
                 {
                   "label": "C",
